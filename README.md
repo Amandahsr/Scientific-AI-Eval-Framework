@@ -8,7 +8,9 @@ The framework decomposes complex scientific applications into foundational scien
 ## Training and Evaluation environments
 Six tasks are proposed across four environment families. Reward functions are designed to assess both the correctness of predicted scientific outputs and their supporting quantitative evidence. More complex environments incorporate conditional partial credit and rubric-based assessment of scientific interpretations.
 
-<img width="468" height="249" alt="image" src="https://github.com/user-attachments/assets/30a62f93-3e71-4cf1-a11e-5492b1243fd0" />
+<p align="center">
+  <img width="850" alt="Phenotypic imaging skill tree" src="https://github.com/user-attachments/assets/30a62f93-3e71-4cf1-a11e-5492b1243fd0" />
+</p>
 
 ## Dataset reliability and scalability
 The framework prioritizes publicly available datasets with experimentally validated or expert-annotated reference measurements for foundational scientific tasks. It also considers:
