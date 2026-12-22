@@ -18,11 +18,10 @@ Reward functions are designed to assess both the correctness of predicted scient
 
 ## Dataset reliability and scalability
 The framework prioritizes publicly available datasets with experimentally validated or expert-annotated reference measurements for foundational scientific tasks. It also considers:
-- Ground-truth availability and reliability.
-- Programmatic derivation of reference measurements.
-- Dataset augmentation and scalability.
-- Biological variability and experimental confounders.
-- Independent experimental validation for downstream applications.
+- Ground-truth availability and reliability
+- Programmatic derivation of reference measurements
+- Dataset augmentation and scalability
+- Independent experimental validation for downstream applications
 
 ## Technical report
 The full report provides detailed task specifications, proposed dataset sources, reward functions and examples for each environment. Read the full technical report [here](https://github.com/Amandahsr/Scientific-AI-Eval-Framework/blob/main/RL%20environments.pdf).
